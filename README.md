@@ -1,7 +1,7 @@
 <h1 align="left">Hey there, I'm Gonçalo 👋</h1>
 
 <a href="https://github.com/goncalogamap">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E5BC6&vCenter=true&width=520&lines=Building+things+at+FC+Porto+%F0%9F%94%B5%E2%9A%AA;Building+fast%2C+reliable+web+apps+%E2%9A%A1;Somos+Porto!+%F0%9F%90%89" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1E5BC6&vCenter=true&width=520&lines=Building+things+at+FC+Porto+%F0%9F%94%B5%E2%9A%AA;Somos+Porto!+%F0%9F%90%89" alt="Typing SVG" />
 </a>
 
 ```ts
